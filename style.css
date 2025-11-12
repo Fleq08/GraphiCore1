@@ -1,0 +1,371 @@
+body {
+  background-color: lightblue;
+}
+
+
+.hero img {
+    width: 75%;
+    height: auto;
+    border-radius: 20px; /* optional for rounded corners */
+    margin-bottom: 30px; /* optional for spacing */
+}
+
+
+.hero {
+    background: lightblue;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+
+
+.hero-content {
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h2 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+    color: #000000;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;  
+    opacity: 0.9;
+    color: #fff;
+}
+
+.hero-box {
+    background: #6a00f4;
+    padding: 32px 24px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgb(255, 0, 242);
+    max-width: 420px;
+    margin: 40px auto;
+    text-align: center;
+}
+.hero-content h2, .hero-content p {
+    color: #00ffff;
+}
+
+
+
+
+/* ===== Category Section ===== */
+.categories {
+padding: 60px 20px;
+text-align: center;
+background-color: #0d0d0d;
+}
+
+.categories h2 {
+font-size: 28px;
+font-weight: bold;
+margin-bottom: 40px;
+color: #fff;
+}
+
+.view-all {
+margin-top: 30px;
+padding: 12px 25px;
+background: #ff00cc;
+color: #fff;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+cursor: pointer;
+transition: background 0.3s, transform 0.2s;
+}
+
+.view-all:hover {
+background: #ff3399;
+transform: scale(1.05);
+}
+
+/* ===== Category Grid ===== */
+.category-grid {
+display: grid;
+grid-template-columns: 1fr;
+gap: 20px;
+}
+
+/* ===== Category Cards ===== */
+.category-card {
+position: relative;
+overflow: hidden;
+border-radius: 15px;
+cursor: pointer;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+background: linear-gradient(135deg, #6a00f4, #a200ff);
+}
+
+.category-card img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+opacity: 0.8;
+transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hover effect */
+.categories {
+padding: 60px 20px;
+text-align: center;
+background-color: lightblue;
+}
+
+.categories h2 {
+font-size: 28px;
+font-weight: bold;
+margin-bottom: 40px;
+color: #fff;
+}
+
+/* กำหนด 2 คอลัมน์ */
+.category-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+}
+
+/* การ์ด */
+.category-card {
+position: relative;
+overflow: hidden;
+border-radius: 15px;
+cursor: pointer;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+background: linear-gradient(135deg, #6a00f4, #a200ff);
+ box-shadow: 0 8px 32px rgb(85, 3, 192);
+}
+
+.category-card {
+position: relative;
+overflow: hidden;
+border-radius: 15px;
+cursor: pointer;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+background: linear-gradient(135deg, #6a00f4, #a200ff);
+ box-shadow: 0 8px 32px rgb(85, 3, 192);
+}
+
+.category-card img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+opacity: 0.8;
+transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.category-card:hover {
+transform: translateY(-5px);
+box-shadow: 0px 8px 25px rgba(162, 0, 255, 0.5);
+}
+
+.category-card:hover img {
+transform: scale(1.1);
+opacity: 0.9;
+}
+
+.card-content {
+position: absolute;
+bottom: 15px;
+left: 20px;
+color: #ffffff;
+text-align: left;
+}
+
+.card-content h3 {
+font-size: 22px;
+font-weight: bold;
+letter-spacing: 1px;
+color: #00fff2;
+}
+
+.card-content p {
+font-size: 14px;
+opacity: 0.85;
+}
+.hero-content1 {
+    text-align: center;
+    color: #00ffff;
+}
+
+.hero-content1 h3 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+    color: #000000;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+
+.hero-box1 {
+    background: #6f00ff;
+    padding: 62px 44px;
+    border-radius: 220px;
+    box-shadow: 0 8px 32px rgb(255, 1, 234); 
+    max-width: 820px;
+    margin: 40px auto;
+    text-align: center;
+}
+.hero-content1 h2  {
+    color: #09ff00;
+}
+
+.hero-content2 {
+    text-align: center;
+    color: #00f7ff;
+}
+
+.hero-content2 h3 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+    color: #000000;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+
+.hero-box2 {
+    background: #203dc2;
+    padding: 62px 44px;
+    border-radius: 220px;
+    box-shadow: 0 8px 32px rgb(1, 255, 158); 
+    max-width: 450px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.hero1 img {
+    width: 35%;
+    height: auto;
+    border-radius: 20px; /* optional for rounded corners */
+    margin-bottom: 30px; /* optional for spacing */
+}
+
+.hero1 {
+    background: lightblue;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+
+.hero-content3 {
+    text-align: center;
+    color: #00f7ff;
+}
+
+.hero-content3 h3 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+    color: #000000;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+
+.hero-box3 {
+    background: #203dc2;
+    padding: 62px 44px;
+    border-radius: 220px;
+    box-shadow: 0 8px 32px rgb(1, 255, 158); 
+    max-width: 300px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+
+/* Responsive มือถือ: ให้เรียงทีละ 1 */
+@media (max-width: 768px) {
+.category-grid {
+grid-template-columns: 1fr;
+}
+}
+
+
+.outline {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.rect {
+  stroke-dashoffset: 5;
+  stroke-dasharray: 0 0 10 40 10 40;
+  transition: 0.5s;
+  stroke: #fff;
+}
+
+.nav {
+  position: relative;
+  width: 470px;
+  height: 60px;
+}
+
+.container:hover .outline .rect {
+  transition: 999999s;
+  /* Must specify these values here as something *different* just so that the transition works properly */
+  stroke-dashoffset: 1;
+  stroke-dasharray: 0;
+}
+
+.container {
+  position: absolute;
+  inset: 0;
+  background: rgba(9, 30, 37, 0.4);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.5em;
+}
+
+.btn {
+  padding: 0.5em 1.5em;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.1s;
+}
+
+.btn:hover {
+  background: #fff3;
+}
+
+.btn:nth-child(1):hover ~ svg .rect {
+  stroke-dashoffset: 0;
+  stroke-dasharray: 0 2 8 73.3 8 10.7;
+}
+
+.btn:nth-child(2):hover ~ svg .rect {
+  stroke-dashoffset: 0;
+  stroke-dasharray: 0 12.6 9.5 49.3 9.5 31.6;
+}
+
+.btn:nth-child(3):hover ~ svg .rect {
+  stroke-dashoffset: 0;
+  stroke-dasharray: 0 24.5 8.5 27.5 8.5 55.5;
+}
+
+.btn:nth-child(4):hover ~ svg .rect {
+  stroke-dashoffset: 0;
+  stroke-dasharray: 0 34.7 6.9 10.2 6.9 76;
+}
+
+.btn:hover ~ .outline .rect {
+  stroke-dashoffset: 0;
+  stroke-dasharray: 0 0 10 40 10 40;
+  transition: 0.5s !important;
+}
